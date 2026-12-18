@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Selected Career | My Digital Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .selected-hero {
+            text-align: center;
+            padding: 75px 8% 45px;
+        }
+
+        .selected-hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .selected-hero h1 span,
+        .content-box h2,
+        .content-box h3 {
+            color: #55D6C2;
+        }
+
+        .selected-hero p {
+            color: #A9C2C1;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .selected-container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 20px 5% 80px;
+        }
+
+        .content-box {
+            background: #12343A;
+            border: 1px solid #245253;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+        }
+
+        .content-box h2 {
+            font-size: 24px;
+            margin-bottom: 18px;
+        }
+
+        .content-box h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .content-box p {
+            color: #B7D0D0;
+            margin-bottom: 12px;
+        }
+
+        .content-box ul {
+            color: #B7D0D0;
+            padding-left: 22px;
+        }
+
+        .content-box li {
+            margin-bottom: 10px;
+        }
+
+        .reason-grid,
+        .connection-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .reason-card,
+        .connection-card {
+            background: #0B2025;
+            border: 1px solid #245253;
+            border-radius: 9px;
+            padding: 22px;
+        }
+
+        .reason-card h3,
+        .connection-card h3 {
+            color: #55D6C2;
+            margin-bottom: 10px;
+        }
+
+        .reason-card p,
+        .connection-card p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .fyp-highlight {
+            background: #0B2025;
+            border-left: 4px solid #55D6C2;
+            padding: 22px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .fyp-highlight h3 {
+            color: #55D6C2;
+        }
+
+        .fyp-highlight p {
+            font-size: 14px;
+        }
+
+        .goal-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .goal-item {
+            background: #0B2025;
+            border: 1px solid #245253;
+            border-radius: 8px;
+            padding: 18px;
+            color: #B7D0D0;
+        }
+
+        .goal-item strong {
+            color: #55D6C2;
+            display: block;
+            margin-bottom: 7px;
+        }
+
+        .conclusion {
+            background: #102B31;
+            border-left: 4px solid #55D6C2;
+        }
+
+        .conclusion p {
+            font-size: 15px;
+        }
+
+        @media (max-width: 700px) {
+            .reason-grid,
+            .connection-grid,
+            .goal-list {
+                grid-template-columns: 1fr;
+            }
+
+            .selected-hero h1 {
+                font-size: 32px;
+            }
+
+            .content-box {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                MY<span>PORTFOLIO.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="career-exploration.html" class="active">Career</a></li>
+                <li><a href="reflection-evidence.html">Portfolio</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section class="selected-hero">
+            <p class="section-label">MY PROFESSIONAL DIRECTION</p>
+
+            <h1>My Selected <span>Career</span></h1>
+
+            <p>
+                Understanding my preferred career, its relevance
+                to my academic background and the professional
+                skills required to achieve my career ambition.
+            </p>
+        </section>
+
+        <div class="selected-container">
+
+            <!-- Selected Career -->
+            <section class="content-box">
+                <p class="section-label">MY FIRST CAREER CHOICE</p>
+
+                <h2>Network Security Engineer</h2>
+
+                <p>
+                    I have selected Network Security Engineer
+                    as my preferred career because it is closely
+                    related to my interest in computer networks,
+                    cybersecurity and protecting digital
+                    infrastructures.
+                </p>
+
+                <p>
+                    This profession focuses on implementing,
+                    maintaining and improving security measures
+                    to protect organisational networks from
+                    unauthorised access, vulnerabilities and
+                    cyber threats.
+                </p>
+            </section>
+
+            <!-- Reasons -->
+            <section class="content-box">
+                <h2>01. Why I Chose This Career</h2>
+
+                <p>
+                    There are several reasons why this career
+                    matches my interests and professional goals.
+                </p>
+
+                <div class="reason-grid">
+
+                    <div class="reason-card">
+                        <h3>Academic Relevance</h3>
+                        <p>
+                            My Information Network Security
+                            specialisation provides relevant
+                            knowledge of computer networks,
+                            network infrastructure and
+                            information security.
+                        </p>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3>Personal Interest</h3>
+                        <p>
+                            I enjoy learning how computer
+                            networks operate, how security
+                            threats occur and how network
+                            environments can be protected.
+                        </p>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3>Practical Challenges</h3>
+                        <p>
+                            I am interested in analysing network
+                            traffic, investigating suspicious
+                            activities and solving technical
+                            security problems.
+                        </p>
+                    </div>
+
+                    <div class="reason-card">
+                        <h3>Professional Development</h3>
+                        <p>
+                            This career offers opportunities
+                            to develop technical expertise
+                            in network protection, security
+                            monitoring and incident response.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Degree Connection -->
+            <section class="content-box">
+                <h2>02. Connection to My Degree</h2>
+
+                <p>
+                    My Bachelor's Degree in Computer Science,
+                    specialising in Information Network Security,
+                    is relevant to the responsibilities of a
+                    Network Security Engineer.
+                </p>
+
+                <div class="connection-grid">
+
+                    <div class="connection-card">
+                        <h3>Computer Networking</h3>
+                        <p>
+                            Provides an understanding of network
+                            communication, protocols, addressing
+                            and infrastructure.
+                        </p>
+                    </div>
+
+                    <div class="connection-card">
+                        <h3>Network Security</h3>
+                        <p>
+                            Helps me understand network threats,
+                            security controls, vulnerabilities
+                            and protection methods.
+                        </p>
+                    </div>
+
+                    <div class="connection-card">
+                        <h3>Programming</h3>
+                        <p>
+                            Develops my ability to write scripts
+                            and create tools that support
+                            network monitoring and automation.
+                        </p>
+                    </div>
+
+                    <div class="connection-card">
+                        <h3>Operating Systems</h3>
+                        <p>
+                            Provides knowledge of system
+                            administration, Linux environments
+                            and operating system security.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Practical Experience -->
+            <section class="content-box">
+                <h2>03. Practical Experience and FYP Relevance</h2>
+
+                <p>
+                    My Final Year Project provides an opportunity
+                    to develop practical knowledge related to
+                    my preferred career.
+                </p>
+
+                <div class="fyp-highlight">
+                    <h3>Real-Time Network Intrusion Detection</h3>
+
+                    <p>
+                        My FYP focuses on developing a real-time
+                        network intrusion detection system using
+                        TShark and Python. The system monitors
+                        network traffic and applies predefined
+                        detection rules to identify selected
+                        suspicious activities.
+                    </p>
+
+                    <p>
+                        This project helps me develop practical
+                        skills in network traffic monitoring,
+                        packet analysis, suspicious activity
+                        detection and security alert handling.
+                    </p>
+                </div>
+
+                <h3 style="margin-top:25px;">Tools and Technologies</h3>
+
+                <ul>
+                    <li><strong>Python:</strong> Developing the monitoring and detection logic.</li>
+                    <li><strong>TShark:</strong> Capturing and analysing network packets.</li>
+                    <li><strong>Kali Linux:</strong> Providing the Linux development and testing environment.</li>
+                    <li><strong>Wireshark:</strong> Supporting network traffic inspection and analysis.</li>
+                    <li><strong>Docker:</strong> Creating an isolated environment for network testing.</li>
+                </ul>
+            </section>
+
+            <!-- Skills -->
+            <section class="content-box">
+                <h2>04. Skills Required for My Selected Career</h2>
+
+                <div class="connection-grid">
+
+                    <div class="connection-card">
+                        <h3>Technical Skills</h3>
+                        <ul>
+                            <li>Network configuration and troubleshooting.</li>
+                            <li>Firewall and VPN management.</li>
+                            <li>Network traffic analysis.</li>
+                            <li>Linux administration.</li>
+                            <li>Security monitoring and incident handling.</li>
+                        </ul>
+                    </div>
+
+                    <div class="connection-card">
+                        <h3>Professional Skills</h3>
+                        <ul>
+                            <li>Critical thinking.</li>
+                            <li>Problem-solving.</li>
+                            <li>Communication.</li>
+                            <li>Teamwork and collaboration.</li>
+                            <li>Continuous learning.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Future Goals -->
+            <section class="content-box">
+                <h2>05. My Professional Goals</h2>
+
+                <p>
+                    To prepare for this career, I plan to improve
+                    my technical knowledge, gain practical
+                    experience and develop relevant professional
+                    certifications.
+                </p>
+
+                <div class="goal-list">
+
+                    <div class="goal-item">
+                        <strong>Short-Term Goal</strong>
+                        Complete my degree and strengthen
+                        my foundation in networking and cybersecurity.
+                    </div>
+
+                    <div class="goal-item">
+                        <strong>Skill Development</strong>
+                        Improve my knowledge of Linux, Python,
+                        network monitoring and security tools.
+                    </div>
+
+                    <div class="goal-item">
+                        <strong>Professional Qualification</strong>
+                        Work towards relevant certifications
+                        such as CCNA and CompTIA Security+.
+                    </div>
+
+                    <div class="goal-item">
+                        <strong>Long-Term Goal</strong>
+                        Gain professional experience and
+                        progress towards becoming a Senior
+                        Network Security Engineer.
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Conclusion -->
+            <section class="content-box conclusion">
+                <h2>My Career Decision</h2>
+
+                <p>
+                    Overall, Network Security Engineer is my
+                    preferred career because it combines my
+                    academic specialisation, personal interests
+                    and professional ambitions. Through my
+                    studies and Final Year Project, I aim to
+                    strengthen the technical and analytical
+                    skills needed to contribute to the protection
+                    of modern network infrastructures.
+                </p>
+            </section>
+
+            <a href="career-exploration.html" class="back-home">
+                ← Back to Career Exploration
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Muhammad Naim bin Azhar.
+            Digital Portfolio | Network Security
+        </p>
+    </footer>
+
+</body>
+</html>
