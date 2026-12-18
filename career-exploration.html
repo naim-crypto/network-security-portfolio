@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Exploration | My Digital Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .career-hero {
+            padding: 75px 8% 45px;
+            text-align: center;
+        }
+
+        .career-hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .career-hero h1 span {
+            color: #55D6C2;
+        }
+
+        .career-hero p {
+            color: #A9C2C1;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .career-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 5% 80px;
+        }
+
+        .career-intro {
+            background: #12343A;
+            border: 1px solid #245253;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+        }
+
+        .career-intro p {
+            color: #B7D0D0;
+        }
+
+        .career-card {
+            background: #12343A;
+            border: 1px solid #245253;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .career-number {
+            color: #55D6C2;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .career-card h2 {
+            color: #55D6C2;
+            font-size: 27px;
+            margin: 8px 0 15px;
+        }
+
+        .career-card > p {
+            color: #B7D0D0;
+            margin-bottom: 20px;
+        }
+
+        .career-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .detail-box {
+            background: #0B2025;
+            border: 1px solid #245253;
+            border-radius: 9px;
+            padding: 20px;
+        }
+
+        .detail-box h3 {
+            color: #55D6C2;
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .detail-box ul {
+            padding-left: 20px;
+            color: #B7D0D0;
+            font-size: 14px;
+        }
+
+        .detail-box li {
+            margin-bottom: 8px;
+        }
+
+        .progression {
+            margin-top: 20px;
+            padding: 18px;
+            background: #0B2025;
+            border-left: 4px solid #55D6C2;
+            border-radius: 5px;
+        }
+
+        .progression h3 {
+            color: #55D6C2;
+            margin-bottom: 8px;
+        }
+
+        .progression p {
+            color: #B7D0D0;
+            font-size: 14px;
+        }
+
+        .selected-career {
+            border: 2px solid #159E91;
+        }
+
+        .selected-label {
+            display: inline-block;
+            background: #159E91;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .comparison {
+            background: #12343A;
+            border: 1px solid #245253;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 35px;
+            overflow-x: auto;
+        }
+
+        .comparison h2 {
+            color: #55D6C2;
+            margin-bottom: 20px;
+        }
+
+        .comparison table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+            color: #B7D0D0;
+            font-size: 14px;
+        }
+
+        .comparison th,
+        .comparison td {
+            border: 1px solid #245253;
+            padding: 13px;
+            text-align: left;
+        }
+
+        .comparison th {
+            background: #0B2025;
+            color: #55D6C2;
+        }
+
+        .career-conclusion {
+            margin-top: 35px;
+            padding: 25px;
+            background: #102B31;
+            border-left: 4px solid #55D6C2;
+            border-radius: 8px;
+        }
+
+        .career-conclusion h2 {
+            color: #55D6C2;
+            margin-bottom: 12px;
+        }
+
+        .career-conclusion p {
+            color: #B7D0D0;
+        }
+
+        @media (max-width: 700px) {
+            .career-details {
+                grid-template-columns: 1fr;
+            }
+
+            .career-hero h1 {
+                font-size: 32px;
+            }
+
+            .career-card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                MY<span>PORTFOLIO.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="career-exploration.html" class="active">Career</a></li>
+                <li><a href="reflection-evidence.html">Portfolio</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="career-hero">
+            <p class="section-label">EXPLORE MY FUTURE</p>
+            <h1>Career <span>Exploration</span></h1>
+            <p>
+                Exploring different computing career pathways
+                and understanding their responsibilities,
+                technical requirements and future opportunities
+                in the cybersecurity industry.
+            </p>
+        </section>
+
+        <div class="career-container">
+
+            <div class="career-intro">
+                <p>
+                    Network security plays an important role in
+                    protecting digital infrastructures, information
+                    systems and organisational networks. Based on
+                    my academic background in Information Network
+                    Security, I have explored three career pathways
+                    that are relevant to my interests and future
+                    professional development.
+                </p>
+            </div>
+
+            <!-- Career 1 -->
+            <section class="career-card selected-career">
+
+                <span class="career-number">CAREER PATHWAY 01</span>
+                <h2>Network Security Engineer</h2>
+                <span class="selected-label">My Preferred Career</span>
+
+                <p>
+                    A Network Security Engineer is responsible for
+                    designing, implementing and maintaining security
+                    measures to protect computer networks from
+                    unauthorised access, cyberattacks and other
+                    security threats.
+                </p>
+
+                <div class="career-details">
+
+                    <div class="detail-box">
+                        <h3>Main Responsibilities</h3>
+                        <ul>
+                            <li>Monitor network traffic and identify suspicious activities.</li>
+                            <li>Configure and maintain firewalls and network security systems.</li>
+                            <li>Identify and investigate network vulnerabilities.</li>
+                            <li>Implement network access controls and security policies.</li>
+                            <li>Respond to network security incidents.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Technical Skills</h3>
+                        <ul>
+                            <li>Computer networking and TCP/IP.</li>
+                            <li>Firewall and VPN configuration.</li>
+                            <li>Network monitoring and packet analysis.</li>
+                            <li>Linux and network administration.</li>
+                            <li>Network security tools such as Wireshark and Nmap.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Personal / Professional Skills</h3>
+                        <ul>
+                            <li>Analytical and problem-solving skills.</li>
+                            <li>Attention to detail.</li>
+                            <li>Communication and teamwork.</li>
+                            <li>Critical thinking.</li>
+                            <li>Ability to work under pressure.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Qualifications and Certifications</h3>
+                        <ul>
+                            <li>Degree in Computer Science, IT or Cybersecurity.</li>
+                            <li>CompTIA Network+.</li>
+                            <li>CompTIA Security+.</li>
+                            <li>Cisco CCNA.</li>
+                            <li>Relevant network security training.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Possible Industries</h3>
+                        <ul>
+                            <li>Telecommunications companies.</li>
+                            <li>Banking and financial institutions.</li>
+                            <li>Government organisations.</li>
+                            <li>IT and cybersecurity companies.</li>
+                            <li>Cloud and data centre providers.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="progression">
+                    <h3>Career Progression</h3>
+                    <p>
+                        Junior Network Engineer → Network Security
+                        Engineer → Senior Network Security Engineer
+                        → Network Security Architect / Security Manager.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Career 2 -->
+            <section class="career-card">
+
+                <span class="career-number">CAREER PATHWAY 02</span>
+                <h2>SOC Analyst</h2>
+
+                <p>
+                    A Security Operations Centre (SOC) Analyst
+                    monitors an organisation's IT infrastructure
+                    to detect, investigate and respond to
+                    cybersecurity threats and suspicious activities.
+                </p>
+
+                <div class="career-details">
+
+                    <div class="detail-box">
+                        <h3>Main Responsibilities</h3>
+                        <ul>
+                            <li>Monitor security alerts and system logs.</li>
+                            <li>Investigate suspicious network activities.</li>
+                            <li>Analyse potential security incidents.</li>
+                            <li>Escalate serious security threats.</li>
+                            <li>Document incidents and prepare reports.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Technical Skills</h3>
+                        <ul>
+                            <li>Network and security fundamentals.</li>
+                            <li>Log analysis and event monitoring.</li>
+                            <li>SIEM platforms such as Splunk and Microsoft Sentinel.</li>
+                            <li>Incident detection and response.</li>
+                            <li>Basic scripting and Linux knowledge.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Personal / Professional Skills</h3>
+                        <ul>
+                            <li>Analytical thinking.</li>
+                            <li>Attention to detail.</li>
+                            <li>Time management.</li>
+                            <li>Communication and teamwork.</li>
+                            <li>Decision-making under pressure.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Qualifications and Certifications</h3>
+                        <ul>
+                            <li>Degree in Cybersecurity, Computer Science or IT.</li>
+                            <li>CompTIA Security+.</li>
+                            <li>CompTIA CySA+.</li>
+                            <li>Microsoft security training and certifications.</li>
+                            <li>Relevant SOC training.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Possible Industries</h3>
+                        <ul>
+                            <li>Managed Security Service Providers (MSSPs).</li>
+                            <li>Banking and financial institutions.</li>
+                            <li>Government security agencies.</li>
+                            <li>Telecommunications companies.</li>
+                            <li>Large corporate organisations.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="progression">
+                    <h3>Career Progression</h3>
+                    <p>
+                        Junior SOC Analyst → SOC Analyst →
+                        Senior SOC Analyst → SOC Team Lead →
+                        SOC Manager / Incident Response Specialist.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Career 3 -->
+            <section class="career-card">
+
+                <span class="career-number">CAREER PATHWAY 03</span>
+                <h2>Cybersecurity Analyst</h2>
+
+                <p>
+                    A Cybersecurity Analyst helps organisations
+                    protect their computer systems, networks and
+                    sensitive information by identifying security
+                    risks, analysing vulnerabilities and supporting
+                    security improvement activities.
+                </p>
+
+                <div class="career-details">
+
+                    <div class="detail-box">
+                        <h3>Main Responsibilities</h3>
+                        <ul>
+                            <li>Assess system and network security risks.</li>
+                            <li>Identify security vulnerabilities.</li>
+                            <li>Review security policies and controls.</li>
+                            <li>Investigate security incidents.</li>
+                            <li>Recommend security improvements.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Technical Skills</h3>
+                        <ul>
+                            <li>Cybersecurity fundamentals.</li>
+                            <li>Vulnerability assessment.</li>
+                            <li>Network and system security.</li>
+                            <li>Security tools such as Nmap and Nessus.</li>
+                            <li>Basic scripting and log analysis.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Personal / Professional Skills</h3>
+                        <ul>
+                            <li>Critical thinking.</li>
+                            <li>Research and analytical skills.</li>
+                            <li>Problem-solving.</li>
+                            <li>Report writing.</li>
+                            <li>Communication and collaboration.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Qualifications and Certifications</h3>
+                        <ul>
+                            <li>Degree in Computer Science, IT or Cybersecurity.</li>
+                            <li>CompTIA Security+.</li>
+                            <li>CompTIA CySA+.</li>
+                            <li>Certified Ethical Hacker (CEH).</li>
+                            <li>Relevant vulnerability management training.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Possible Industries</h3>
+                        <ul>
+                            <li>Cybersecurity consulting firms.</li>
+                            <li>Banking and financial institutions.</li>
+                            <li>Government organisations.</li>
+                            <li>Healthcare organisations.</li>
+                            <li>IT service providers.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="progression">
+                    <h3>Career Progression</h3>
+                    <p>
+                        Junior Cybersecurity Analyst →
+                        Cybersecurity Analyst → Senior Cybersecurity
+                        Analyst → Security Consultant / Security Manager.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Comparison -->
+            <section class="comparison">
+                <h2>Career Comparison</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Criteria</th>
+                            <th>Network Security Engineer</th>
+                            <th>SOC Analyst</th>
+                            <th>Cybersecurity Analyst</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Main Focus</td>
+                            <td>Network protection</td>
+                            <td>Threat monitoring</td>
+                            <td>Security risk analysis</td>
+                        </tr>
+
+                        <tr>
+                            <td>Key Skills</td>
+                            <td>Networking and firewalls</td>
+                            <td>SIEM and incident response</td>
+                            <td>Risk and vulnerability assessment</td>
+                        </tr>
+
+                        <tr>
+                            <td>Common Tools</td>
+                            <td>Wireshark, Nmap</td>
+                            <td>Splunk, Sentinel</td>
+                            <td>Nessus, Nmap</td>
+                        </tr>
+
+                        <tr>
+                            <td>Security Role</td>
+                            <td>Prevent network threats</td>
+                            <td>Detect and respond to threats</td>
+                            <td>Assess and reduce security risks</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Conclusion -->
+            <section class="career-conclusion">
+                <h2>My Career Exploration Conclusion</h2>
+
+                <p>
+                    After exploring these three career pathways,
+                    I found that each career plays an important
+                    role in protecting organisational information
+                    systems and network infrastructures.
+                    However, Network Security Engineer is my
+                    preferred career because it closely matches
+                    my academic background and interests in
+                    computer networking, network monitoring
+                    and security technologies.
+                </p>
+            </section>
+
+            <a href="about.html" class="back-home">
+                ← Previous: About Me
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Muhammad Naim bin Azhar.
+            Digital Portfolio | Network Security
+        </p>
+    </footer>
+
+</body>
+</html>
