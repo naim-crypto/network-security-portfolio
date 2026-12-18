@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | My Digital Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-hero {
+            padding: 75px 8% 45px;
+            text-align: center;
+        }
+
+        .about-hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .about-hero h1 span {
+            color: #55D6C2;
+        }
+
+        .about-hero p {
+            color: #A9C2C1;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .about-container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 20px 5% 80px;
+        }
+
+        .about-box {
+            background: #12343A;
+            border: 1px solid #245253;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+        }
+
+        .about-box h2 {
+            color: #55D6C2;
+            margin-bottom: 18px;
+            font-size: 24px;
+        }
+
+        .about-box p {
+            color: #B7D0D0;
+            margin-bottom: 12px;
+        }
+
+        .interest-grid,
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .interest-card,
+        .skill-card {
+            background: #0B2025;
+            border: 1px solid #245253;
+            padding: 22px;
+            border-radius: 9px;
+        }
+
+        .interest-card h3,
+        .skill-card h3 {
+            color: #55D6C2;
+            margin-bottom: 10px;
+        }
+
+        .interest-card p,
+        .skill-card p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .career-highlight {
+            border-left: 4px solid #55D6C2;
+            padding: 18px 22px;
+            background: #0B2025;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .career-highlight h3 {
+            color: #55D6C2;
+            margin-bottom: 8px;
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-top: 10px;
+            color: #55D6C2;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            .interest-grid,
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-hero h1 {
+                font-size: 32px;
+            }
+
+            .about-box {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                MY<span>PORTFOLIO.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="career-exploration.html">Career</a></li>
+                <li><a href="reflection-evidence.html">Portfolio</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="about-hero">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h1>About <span>Me</span></h1>
+            <p>
+                My academic journey, computing interests,
+                technical abilities and professional ambitions.
+            </p>
+        </section>
+
+        <div class="about-container">
+
+            <!-- Academic Background -->
+            <section class="about-box">
+                <h2>01. Academic Background</h2>
+
+                <p>
+                    I am currently pursuing a Bachelor's Degree in
+                    Computer Science at Universiti Sultan Zainal Abidin
+                    (UNISZA), specialising in Information Network Security.
+                </p>
+
+                <p>
+                    Through my studies, I have developed an understanding
+                    of computer networks, information security,
+                    programming and computing technologies. My academic
+                    experience has encouraged me to explore how digital
+                    systems and network infrastructures can be protected
+                    against security threats.
+                </p>
+            </section>
+
+            <!-- Computing Interests -->
+            <section class="about-box">
+                <h2>02. Computing Interests</h2>
+
+                <p>
+                    I am particularly interested in the following
+                    computing areas:
+                </p>
+
+                <div class="interest-grid">
+
+                    <div class="interest-card">
+                        <h3>Network Security</h3>
+                        <p>
+                            Understanding network vulnerabilities,
+                            monitoring traffic and protecting
+                            network infrastructures.
+                        </p>
+                    </div>
+
+                    <div class="interest-card">
+                        <h3>Cybersecurity</h3>
+                        <p>
+                            Learning about cyber threats,
+                            security techniques and methods
+                            for protecting digital information.
+                        </p>
+                    </div>
+
+                    <div class="interest-card">
+                        <h3>Network Monitoring</h3>
+                        <p>
+                            Analysing network traffic and
+                            identifying unusual or suspicious
+                            network activities.
+                        </p>
+                    </div>
+
+                    <div class="interest-card">
+                        <h3>System Administration</h3>
+                        <p>
+                            Exploring Linux environments,
+                            system configurations and
+                            network management.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Existing Skills -->
+            <section class="about-box">
+                <h2>03. Existing Technical and Personal Skills</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Technical Skills</h3>
+                        <p>
+                            • Basic computer networking<br>
+                            • Python programming<br>
+                            • Linux fundamentals<br>
+                            • Network traffic analysis<br>
+                            • Basic web development<br>
+                            • Familiarity with TShark and Wireshark
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Personal Skills</h3>
+                        <p>
+                            • Problem-solving<br>
+                            • Critical thinking<br>
+                            • Self-learning<br>
+                            • Teamwork<br>
+                            • Communication<br>
+                            • Time management
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Work Interests -->
+            <section class="about-box">
+                <h2>04. Type of Work That Interests Me</h2>
+
+                <p>
+                    I am interested in practical technical work that
+                    involves analysing network activities, investigating
+                    security issues, monitoring systems and implementing
+                    security measures to protect computer networks.
+                </p>
+
+                <p>
+                    I also enjoy learning new technologies and using
+                    practical tools to understand how network systems
+                    operate and how potential security threats
+                    can be identified.
+                </p>
+            </section>
+
+            <!-- Career Aspiration -->
+            <section class="about-box">
+                <h2>05. My Initial Career Aspiration</h2>
+
+                <div class="career-highlight">
+                    <h3>Network Security Engineer</h3>
+
+                    <p>
+                        My initial career aspiration is to become a
+                        Network Security Engineer. I aim to develop
+                        the technical knowledge and practical skills
+                        required to monitor network infrastructures,
+                        identify security vulnerabilities, detect
+                        suspicious activities and implement effective
+                        network security solutions.
+                    </p>
+                </div>
+            </section>
+
+            <a href="index.html" class="back-home">
+                ← Back to Homepage
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Muhammad Naim bin Azhar.
+            Digital Portfolio | Network Security
+        </p>
+    </footer>
+
+</body>
+</html>
