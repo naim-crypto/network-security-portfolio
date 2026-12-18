@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | Network Security</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b2024;
+    color: #c0d5d9;
+    line-height: 1.8;
+}
+
+header {
+    background: #0d292e;
+    border-bottom: 1px solid #19474a;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #55d6c2;
+}
+
+nav a {
+    color: #c0d5d9;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #55d6c2;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.hero small {
+    color: #55d6c2;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 42px;
+    color: white;
+    margin: 15px 0;
+}
+
+h1 span,
+h2,
+h3 {
+    color: #55d6c2;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+}
+
+.section {
+    background: #14383d;
+    border: 1px solid #24565a;
+    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+}
+
+.project {
+    background: #0d292e;
+    border: 1px solid #24565a;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 22px;
+}
+
+.project h3 {
+    margin-bottom: 10px;
+}
+
+.tag {
+    display: inline-block;
+    background: #174e4d;
+    color: #55d6c2;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin: 10px 5px 5px 0;
+}
+
+.project ul {
+    padding-left: 22px;
+    margin-top: 10px;
+}
+
+.project li {
+    margin-bottom: 7px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #55d6c2;
+    text-decoration: none;
+    border: 1px solid #55d6c2;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+.project-link:hover {
+    background: #159b8d;
+    color: white;
+}
+
+.reflection {
+    border-left: 4px solid #55d6c2;
+    background: #0d292e;
+    padding: 22px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #07191d;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="logo">MY<span>PORTFOLIO.</span></div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="career-exploration.html">Career</a>
+        <a href="reflection-evidence.html" class="active">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+    <small>SHOWCASING MY WORK</small>
+    <h1>My <span>Technical Portfolio</span></h1>
+    <p>
+        A collection of my academic projects, practical
+        experiences and technical skills in computer
+        science, networking and cybersecurity.
+    </p>
+</section>
+
+<section class="section">
+    <h2>01. Featured Project</h2>
+    <p>
+        My Final Year Project focuses on real-time network
+        monitoring and intrusion detection using network
+        traffic analysis and predefined detection rules.
+    </p>
+
+    <div class="project">
+        <h3>Real-Time Network Intrusion Detection System</h3>
+        <span class="tag">Final Year Project</span>
+        <span class="tag">In Progress</span>
+
+        <p>
+            Developing a system using TShark and Python to
+            monitor network traffic and identify selected
+            suspicious activities through predefined rules.
+        </p>
+
+        <h3>Project Objectives</h3>
+        <ul>
+            <li>Monitor network traffic in real time.</li>
+            <li>Identify suspicious network activities.</li>
+            <li>Generate security alerts.</li>
+            <li>Evaluate detection performance.</li>
+        </ul>
+
+        <h3>Tools and Technologies</h3>
+        <span class="tag">Python</span>
+        <span class="tag">TShark</span>
+        <span class="tag">Kali Linux</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Wireshark</span>
+    </div>
+</section>
+
+<section class="section">
+    <h2>02. Network Security Practical Labs</h2>
+
+    <div class="project">
+        <h3>Network Traffic Analysis</h3>
+        <p>
+            Practising network packet inspection and
+            traffic analysis using Wireshark and TShark.
+        </p>
+        <span class="tag">Wireshark</span>
+        <span class="tag">TShark</span>
+        <span class="tag">Packet Analysis</span>
+    </div>
+
+    <div class="project">
+        <h3>Network Scanning</h3>
+        <p>
+            Learning network discovery and service
+            identification using Nmap and Zenmap.
+        </p>
+        <span class="tag">Nmap</span>
+        <span class="tag">Zenmap</span>
+        <span class="tag">Kali Linux</span>
+    </div>
+</section>
+
+<section class="section">
+    <h2>03. Web Development Projects</h2>
+
+    <div class="project">
+        <h3>Movie Ticket Purchase System</h3>
+        <p>
+            An academic web development project involving
+            movie information, showtimes, seat selection
+            and ticket booking.
+        </p>
+        <span class="tag">PHP</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+    </div>
+
+    <div class="project">
+        <h3>Product Management System</h3>
+        <p>
+            A web-based system for managing product
+            information, prices, quantities and images.
+        </p>
+        <span class="tag">PHP</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+    </div>
+</section>
+
+<section class="section">
+    <h2>04. Technical Skills</h2>
+
+    <span class="tag">Python</span>
+    <span class="tag">PHP</span>
+    <span class="tag">MySQL</span>
+    <span class="tag">Linux</span>
+    <span class="tag">Kali Linux</span>
+    <span class="tag">Wireshark</span>
+    <span class="tag">TShark</span>
+    <span class="tag">Nmap</span>
+    <span class="tag">Docker</span>
+    <span class="tag">Network Security</span>
+</section>
+
+<section class="section">
+    <h2>05. Learning Reflection</h2>
+
+    <div class="reflection">
+        <h3>My Learning Journey</h3>
+        <p>
+            Throughout my Computer Science studies,
+            I have developed an interest in computer
+            networks and cybersecurity. Practical
+            projects and laboratory exercises have
+            helped me improve my technical knowledge,
+            problem-solving abilities and understanding
+            of network security.
+        </p>
+    </div>
+
+    <div class="reflection">
+        <h3>Future Improvement</h3>
+        <p>
+            I aim to improve my networking and
+            cybersecurity skills through continuous
+            learning, practical experience and
+            professional certifications.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    © 2026 Muhammad Naim bin Azhar.
+    Digital Portfolio | Network Security
+</footer>
+
+</body>
+</html>
